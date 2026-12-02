@@ -388,6 +388,7 @@
 | [0062-unique-paths](https://github.com/meizhuixu/LeetCode/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/meizhuixu/LeetCode/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/meizhuixu/LeetCode/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/meizhuixu/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/meizhuixu/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/meizhuixu/LeetCode/tree/master/0202-happy-number) |
 | [0279-perfect-squares](https://github.com/meizhuixu/LeetCode/tree/master/0279-perfect-squares) |
@@ -559,6 +560,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/meizhuixu/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/meizhuixu/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/meizhuixu/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/meizhuixu/leetcode/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/meizhuixu/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
@@ -652,6 +654,7 @@
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/meizhuixu/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/meizhuixu/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/meizhuixu/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/meizhuixu/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -662,6 +665,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/meizhuixu/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/meizhuixu/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/meizhuixu/leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/meizhuixu/leetcode/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/meizhuixu/leetcode/tree/master/0102-binary-tree-level-order-traversal) |
@@ -749,6 +753,7 @@
 | [0070-climbing-stairs](https://github.com/meizhuixu/LeetCode/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/meizhuixu/LeetCode/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/meizhuixu/LeetCode/tree/master/0091-decode-ways) |
+| [0096-unique-binary-search-trees](https://github.com/meizhuixu/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/meizhuixu/LeetCode/tree/master/0097-interleaving-string) |
 | [0118-pascals-triangle](https://github.com/meizhuixu/LeetCode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/meizhuixu/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
