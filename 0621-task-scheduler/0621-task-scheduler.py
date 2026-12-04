@@ -1,29 +1,28 @@
 class Solution:
-    def leastInterval(self, tasks: List[str], n: int) -> int:
-        # simulation/pq
-        # pq = [-3, -3]   pop the most freq task
-        # queue = [(-2, 4), (-2, 5)]  FIFO the first task back to pq
-
-        hashmap = Counter(tasks)
+    def leastInterval(self, tasks: list[str], n: int) -> int:
+        task_freq = Counter(tasks)
         pq = []
-        for freq in hashmap.values():
+        for _, freq in task_freq.items():
             heapq.heappush(pq, -freq)
 
         queue = deque()
         time = 0
-        while pq or queue:
+        while queue or pq:
             time += 1
+
             if pq:
                 neg_freq = heapq.heappop(pq)
-                if neg_freq < -1:
-                    queue.append((neg_freq + 1, time + n))
+                neg_freq += 1
+                if neg_freq < 0:
+                    queue.append((time + n, neg_freq))
 
-            if queue and queue[0][1] == time:
-                neg_freq, _ = queue.popleft()
+            if queue and queue[0][0] == time:
+                _, neg_freq = queue.popleft()
                 heapq.heappush(pq, neg_freq)
 
         return time
+            
 
 
-    
+
         
