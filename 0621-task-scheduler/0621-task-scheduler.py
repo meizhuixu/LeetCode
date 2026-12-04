@@ -8,7 +8,10 @@ class Solution:
         queue = deque()
         time = 0
         while queue or pq:
-            time += 1
+            if not pq and queue:
+                time = queue[0][0]
+            else:
+                time += 1
 
             if pq:
                 neg_freq = heapq.heappop(pq)
