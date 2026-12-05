@@ -5,14 +5,24 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def isValidBST(self, root: Optional[TreeNode]) -> bool:
-        
-        def dfs(node, hi, lo) -> bool:
+    def isValidBST(self, root: TreeNode | None) -> bool:
+        self.max_left = float('-inf')
+
+        def inorder(node):
             if not node:
                 return True
-            val = node.val
-            if not lo < val < hi:
+
+            l = inorder(node.left)
+
+            if node.val <= self.max_left:
                 return False
-            return dfs(node.left, val, lo) and dfs(node.right, hi, val)
+            self.max_left = node.val
+
+            r = inorder(node.right)
+            return l and r
+
+        return inorder(root)
+
+
+            
         
-        return dfs(root, float('inf'), float('-inf'))
