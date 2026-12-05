@@ -6,29 +6,24 @@
 #         self.right = right
 class Solution:
     def deleteNode(self, root: TreeNode | None, key: int) -> TreeNode | None:
-        def preorder(node):
-            if not node:
-                return None
+        if not root:
+            return None
 
-            if node.val == key:
-                if not node.right:
-                    return node.left
-                elif not node.left:
-                    return node.right
-                else:
-                    temp = node.right
-                    while temp.left:
-                        temp = temp.left
-                    temp.left = node.left
-                    return node.right
+        if root.val == key:
+            if not root.right:
+                return root.left
+            elif not root.left:
+                return root.right
+            else:
+                temp = root.right
+                while temp.left:
+                    temp = temp.left
+                temp.left = root.left
+                return root.right
 
-            node.left = preorder(node.left)
-            node.right = preorder(node.right)
-            return node
-
-        return preorder(root)
-
-            
-
-
-        
+        elif root.val > key:
+            root.left = self.deleteNode(root.left, key)
+        else:
+            root.right = self.deleteNode(root.right, key)
+        return root
+   
