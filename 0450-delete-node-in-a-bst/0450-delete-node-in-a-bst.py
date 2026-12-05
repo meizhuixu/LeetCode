@@ -18,8 +18,8 @@ class Solution:
                 temp = root.right
                 while temp.left:
                     temp = temp.left
-                temp.left = root.left
-                return root.right
+                root.val = temp.val
+                root.right = self.deleteNode(root.right, root.val)
 
         elif root.val > key:
             root.left = self.deleteNode(root.left, key)
