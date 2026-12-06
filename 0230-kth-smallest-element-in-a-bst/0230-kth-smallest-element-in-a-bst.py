@@ -10,14 +10,15 @@ class Solution:
         self.ans = -1
 
         def inorder(node):
-            if not node:
+            if not node or self.ans >= 0:
                 return
 
             inorder(node.left)
 
             self.count += 1
             if self.count == k:
-               self.ans = node.val
+                self.ans = node.val
+                return
 
             inorder(node.right)
 
