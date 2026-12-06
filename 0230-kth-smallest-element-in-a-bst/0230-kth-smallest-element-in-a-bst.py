@@ -4,27 +4,23 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
-
 class Solution:
-    def kthSmallest(self, root: Optional[TreeNode], k: int) -> int:
-        # inorder traversal
+    def kthSmallest(self, root: TreeNode | None, k: int) -> int:
         self.count = 0
-        self.res = -1
-        
-        def dfs(node):
-            #base case
-            if not node or self.res >= 0:
+        self.ans = -1
+
+        def inorder(node):
+            if not node:
                 return
-                
-            dfs(node.left)
-            
+
+            inorder(node.left)
+
             self.count += 1
             if self.count == k:
-                self.res = node.val
-                return
-                
-            dfs(node.right)
-            
-        dfs(root)
-        return self.res
+               self.ans = node.val
+
+            inorder(node.right)
+
+        inorder(root)
+        return self.ans
         
