@@ -5,32 +5,21 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def findMode(self, root: TreeNode | None) -> list[int]:
-        self.mode = []
-        self.prev = None
-        self.count = self.max_count = 0
-
-        def inorder(node):
+    def findMode(self, root: Optional[TreeNode]) -> List[int]:
+        def traversal(node):
             if not node:
                 return
 
-            inorder(node.left)
+            self.hashmap[node.val] += 1
+            traversal(node.left)
+            traversal(node.right)
 
-            if node.val == self.prev:
-                self.count += 1
-            else:
-                self.prev = node.val
-                self.count = 1
+        self.hashmap = defaultdict(int)
+        traversal(root)
+        max_count = max(self.hashmap.values())
+        result = []
+        for key, value in self.hashmap.items():
+            if value == max_count:
+                result.append(key)
 
-            if self.count == self.max_count:
-                self.mode.append(node.val)
-            elif self.count > self.max_count:
-                self.max_count = self.count
-                self.mode = [node.val]
-
-            inorder(node.right)
-
-        inorder(root)
-        return self.mode
-
-        
+        return result
