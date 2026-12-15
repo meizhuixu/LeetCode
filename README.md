@@ -659,6 +659,7 @@
 | [0743-network-delay-time](https://github.com/meizhuixu/LeetCode/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/meizhuixu/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/meizhuixu/LeetCode/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/meizhuixu/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/meizhuixu/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [0965-univalued-binary-tree](https://github.com/meizhuixu/LeetCode/tree/master/0965-univalued-binary-tree) |
@@ -768,6 +769,7 @@
 | [0743-network-delay-time](https://github.com/meizhuixu/LeetCode/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/meizhuixu/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/meizhuixu/LeetCode/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/meizhuixu/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/meizhuixu/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [0965-univalued-binary-tree](https://github.com/meizhuixu/LeetCode/tree/master/0965-univalued-binary-tree) |
@@ -898,6 +900,7 @@
 | [0694-number-of-distinct-islands](https://github.com/meizhuixu/LeetCode/tree/master/0694-number-of-distinct-islands) |
 | [0695-max-area-of-island](https://github.com/meizhuixu/LeetCode/tree/master/0695-max-area-of-island) |
 | [0778-swim-in-rising-water](https://github.com/meizhuixu/LeetCode/tree/master/0778-swim-in-rising-water) |
+| [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/meizhuixu/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1584-min-cost-to-connect-all-points](https://github.com/meizhuixu/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
@@ -912,6 +915,7 @@
 | [0332-reconstruct-itinerary](https://github.com/meizhuixu/LeetCode/tree/master/0332-reconstruct-itinerary) |
 | [0684-redundant-connection](https://github.com/meizhuixu/leetcode/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/meizhuixu/LeetCode/tree/master/0743-network-delay-time) |
+| [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/meizhuixu/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/meizhuixu/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/meizhuixu/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
@@ -1075,4 +1079,12 @@
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/meizhuixu/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/meizhuixu/LeetCode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
