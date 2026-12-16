@@ -662,6 +662,7 @@
 | [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/meizhuixu/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/meizhuixu/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
+| [0886-possible-bipartition](https://github.com/meizhuixu/LeetCode/tree/master/0886-possible-bipartition) |
 | [0965-univalued-binary-tree](https://github.com/meizhuixu/LeetCode/tree/master/0965-univalued-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/meizhuixu/LeetCode/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/meizhuixu/LeetCode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
@@ -772,6 +773,7 @@
 | [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/meizhuixu/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/meizhuixu/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
+| [0886-possible-bipartition](https://github.com/meizhuixu/LeetCode/tree/master/0886-possible-bipartition) |
 | [0965-univalued-binary-tree](https://github.com/meizhuixu/LeetCode/tree/master/0965-univalued-binary-tree) |
 | [0994-rotting-oranges](https://github.com/meizhuixu/leetcode/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/meizhuixu/leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -901,6 +903,7 @@
 | [0695-max-area-of-island](https://github.com/meizhuixu/LeetCode/tree/master/0695-max-area-of-island) |
 | [0778-swim-in-rising-water](https://github.com/meizhuixu/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/meizhuixu/LeetCode/tree/master/0886-possible-bipartition) |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/meizhuixu/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1584-min-cost-to-connect-all-points](https://github.com/meizhuixu/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
@@ -918,6 +921,7 @@
 | [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/meizhuixu/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/meizhuixu/LeetCode/tree/master/0797-all-paths-from-source-to-target) |
+| [0886-possible-bipartition](https://github.com/meizhuixu/LeetCode/tree/master/0886-possible-bipartition) |
 | [1135-connecting-cities-with-minimum-cost](https://github.com/meizhuixu/LeetCode/tree/master/1135-connecting-cities-with-minimum-cost) |
 | [1584-min-cost-to-connect-all-points](https://github.com/meizhuixu/LeetCode/tree/master/1584-min-cost-to-connect-all-points) |
 ## Bucket Sort
@@ -1083,8 +1087,10 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/meizhuixu/LeetCode/tree/master/0886-possible-bipartition) |
 ## Bipartite Graph
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/meizhuixu/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/meizhuixu/LeetCode/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->
