@@ -1,31 +1,26 @@
 class Solution:
-    def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        # dfs: no cycle
-        # build graph
+    def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
         graph = defaultdict(list)
+        in_degree = [0] * numCourses
         for a, b in prerequisites:
             graph[b].append(a)
+            in_degree[a] += 1
 
-        def dfs(course, path):
-            if path[course] == 1:
-                return False
-            if path[course] == 2:
-                return True
-            
-            path[course] = 1
-            for nxt in graph[course]:
-                if not dfs(nxt, path):
-                    return False
-            path[course] = 2
+        queue = deque()
+        for i, num in enumerate(in_degree):
+            if num == 0:
+                queue.append(i)
 
-            return True
+        count = 0
+        while queue:
+            curr = queue.popleft()
+            count += 1
 
-        path = [0] * numCourses # 0:unvisited  1: visiting  2: visited
-        for i in range(numCourses):
-            if path[i] == 0:
-                if not dfs(i, path):
-                    return False
+            for nxt in graph[curr]:
+                in_degree[nxt] -= 1
+                if in_degree[nxt] == 0:
+                    queue.append(nxt)
 
-        return True
+        return True if count == numCourses else False
 
         
