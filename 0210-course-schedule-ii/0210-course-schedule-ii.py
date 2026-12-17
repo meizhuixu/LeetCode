@@ -1,33 +1,24 @@
 class Solution:
-    def findOrder(self, numCourses: int, prerequisites: List[List[int]]) -> List[int]:
+    def findOrder(self, numCourses: int, prerequisites: list[list[int]]) -> list[int]:
         graph = defaultdict(list)
+        in_degree = [0] * numCourses
         for a, b in prerequisites:
             graph[b].append(a)
+            in_degree[a] += 1
 
-        path = [0] * numCourses  # 0: unvisited  1: visiting  2: visited
+        queue = deque()
+        for i, num in enumerate(in_degree):
+            if num == 0:
+                queue.append(i)
+
         res = []
-        def dfs(course):
-            if path[course] == 1:
-                return False
-            if path[course] == 2:
-                return True
+        while queue:
+            curr = queue.popleft()
+            res.append(curr)
 
-            path[course] = 1
-            for nxt in graph[course]:
-                if not dfs(nxt):
-                    return False
+            for nxt in graph[curr]:
+                in_degree[nxt] -= 1
+                if in_degree[nxt] == 0:
+                    queue.append(nxt)
 
-            path[course] = 2  # 一开始漏写了
-            res.append(course)
-            return True
-
-        for i in range(numCourses):
-            if path[i] == 0:
-                if not dfs(i):
-
-                    return []
-
-        return res[::-1]
-
-        
-        
+        return res if len(res) == numCourses else []
