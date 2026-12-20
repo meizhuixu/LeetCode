@@ -4,15 +4,15 @@ class Solution:
         colors = [0] * n  # 0:unvisited  1: group A   2: group B
 
         def dfs(node, group):
-            if colors[node] == group:
-                return True
-            if colors[node] == -group:
-                return False
-            
             colors[node] = group
+            
             for nxt in graph[node]:
-                if not dfs(nxt, -group):
+                if colors[nxt] == group:
                     return False
+                if colors[nxt] == 0:
+                    if not dfs(nxt, -group):
+                        return False
+
             return True
 
         for i in range(n):
