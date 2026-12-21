@@ -1,25 +1,26 @@
 class Solution:
     def possibleBipartition(self, n: int, dislikes: list[list[int]]) -> bool:
-        graph = [[] for i in range(n + 1)]
+        # build undirected graph
+        graph = defaultdict(list)
         for a, b in dislikes:
             graph[a].append(b)
             graph[b].append(a)
 
-        groups = [0] * (n + 1)
+        colors = [0] * (n + 1) # 0: unvisited  1: first group a   -1: second group
+        def dfs(p, color):
+            colors[p] = color
 
-        def dfs(person, state):
-            groups[person] = state
-            for dislike in graph[person]:
-                if groups[dislike] == state:
+            for nxt in graph[p]:
+                if colors[nxt] == color:
                     return False
-                if groups[dislike] == 0:
-                    if not dfs(dislike, -state):
+                if colors[nxt] == 0:
+                    if not dfs(nxt, -color):
                         return False
 
             return True
 
         for i in range(1, n + 1):
-            if groups[i] == 0:
+            if colors[i] == 0:
                 if not dfs(i, 1):
                     return False
 
