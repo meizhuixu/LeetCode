@@ -14,13 +14,14 @@ class Solution:
                 return value
 
             visited.add(a)
+            res = -1
             for nxt, v in graph[a]:
                 if nxt not in visited:
                     res = dfs(nxt, b, value * v)
-                    if res is not None:
+                    if res != -1:
                         return res
 
-            return None
+            return res
 
         for c, d in queries:
             if c not in graph or d not in graph:
@@ -28,17 +29,6 @@ class Solution:
             else:
                 visited = set()
                 res = dfs(c, d, 1)
-                if res:
-                    results.append(res)
-                else:
-                    results.append(-1.0)
+                results.append(res)
 
         return results
-
-            
-
-
-            
-
-
-        
