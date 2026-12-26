@@ -1,20 +1,24 @@
 class Solution:
     def possibleBipartition(self, n: int, dislikes: list[list[int]]) -> bool:
-        # build undirected graph
+        # 1. build undirected graph
+        # time O(E)   space  O(E+V)
         graph = defaultdict(list)
         for a, b in dislikes:
             graph[a].append(b)
             graph[b].append(a)
 
-        colors = [0] * (n + 1) # 0: unvisited  1: first group a   -1: second group
-        def dfs(p, color):
-            colors[p] = color
+        # 2. dfs
+        # 0: unvisited   1: group1    -1: group2
+        # time O(E+V)  space O(V)
+        colors = [0] * (n + 1)
+        def dfs(p, group):
+            colors[p] = group
 
             for nxt in graph[p]:
-                if colors[nxt] == color:
+                if colors[nxt] == group:
                     return False
                 if colors[nxt] == 0:
-                    if not dfs(nxt, -color):
+                    if not dfs(nxt, -group):
                         return False
 
             return True
@@ -25,5 +29,3 @@ class Solution:
                     return False
 
         return True
-
-        
