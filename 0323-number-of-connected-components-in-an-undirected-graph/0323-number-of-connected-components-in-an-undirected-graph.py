@@ -1,38 +1,28 @@
-# add count to record the number of components
-# initiate count as the number of nodes
-# whenever join two nodes(edge), count - 1
-# after join all the nodes by edges, return count
 class UnionFind:
     def __init__(self, n):
-        self.parent = [i for i in range(n)]  # idx: node  val: its parent
+        self.parent = [i for i in range(n)]
         self.count = n
-        
+
     def find(self, u):
-        if self.parent[u] == u:
+        if u == self.parent[u]:
             return u
         self.parent[u] = self.find(self.parent[u])
         return self.parent[u]
-        
-    def isSame(self, u, v):  # No need here
-        u = self.find(u)
-        v = self.find(v)
-        return u == v
-        
+
     def join(self, u, v):
         u = self.find(u)
         v = self.find(v)
         if u == v:
-            return
+            return False
         self.parent[u] = v
         self.count -= 1
-
+        return True
 
 class Solution:
-    def countComponents(self, n: int, edges: List[List[int]]) -> int:
+    def countComponents(self, n: int, edges: list[list[int]]) -> int:
         uf = UnionFind(n)
-        for u, v in edges:
-            uf.join(u, v)
+
+        for a, b in edges:
+            uf.join(a, b)
+
         return uf.count
-            
-        
-        
