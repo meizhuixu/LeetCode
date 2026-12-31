@@ -8,11 +8,6 @@ class UnionFind:
         self.parent[u] = self.find(self.parent[u])
         return self.parent[u]
 
-    # def isSame(self, u, v):
-    #     u = self.find(u)
-    #     v = self.find(v)
-    #     return u == v
-
     def join(self, u, v):
         u = self.find(u)
         v = self.find(v)
@@ -23,15 +18,15 @@ class UnionFind:
 
 
 class Solution:
-    def validTree(self, n: int, edges: List[List[int]]) -> bool:
-        # edges = n - 1
+    def validTree(self, n: int, edges: list[list[int]]) -> bool:
+        # tree: edges = n - 1; no cycle
         if len(edges) != n - 1:
             return False
 
-        # no cycle
+        # check cycle
         uf = UnionFind(n)
-        for u, v in edges:
-            if not uf.join(u, v):
+        for a, b in edges:
+            if not uf.join(a, b):
                 return False
 
         return True
